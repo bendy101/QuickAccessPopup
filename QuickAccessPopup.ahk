@@ -34600,12 +34600,14 @@ TODO
 	{
 		saActiveFileManagerSystemNames := StrSplit("WindowsExplorer|DirectoryOpus|TotalCommander|QAPconnect", "|")
 		
-		###_D("", 1, 1) ; to capture instance values
-		###_O("o_FileManagers", this) ; to capture instance values
-		###_O("o_FileManagers.SA (strFileManagerSystemName)", this.SA, "strFileManagerSystemName") ; to capture instance values
-		loop, % saActiveFileManagerSystemNames.Length()
-			###_O("o_FileManagers.SA[" . A_Index . "] (" . this.SA[A_Index].AA.strFileManagerSystemName . ")", this.SA[A_Index]) ; to capture instance values
-		###_D(Clipboard, 1, 1) ; to capture instance values
+		; Debug helpers ###_D / ###_O come from a private library that is not in the GitHub source.
+		; Comment them out so Ahk2Exe can compile this file. CopyClassStructure is only called from a commented dev line.
+		; ###_D("", 1, 1) ; to capture instance values
+		; ###_O("o_FileManagers", this) ; to capture instance values
+		; ###_O("o_FileManagers.SA (strFileManagerSystemName)", this.SA, "strFileManagerSystemName") ; to capture instance values
+		; loop, % saActiveFileManagerSystemNames.Length()
+		;	###_O("o_FileManagers.SA[" . A_Index . "] (" . this.SA[A_Index].AA.strFileManagerSystemName . ")", this.SA[A_Index]) ; to capture instance values
+		; ###_D(Clipboard, 1, 1) ; to capture instance values
 	}
 	;---------------------------------------------------------
 
